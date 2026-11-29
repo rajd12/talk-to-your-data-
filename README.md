@@ -6,6 +6,8 @@ by converting them to SQL, running the query, and explaining the result.
 ## Demo
 <img width="947" height="862" alt="Screenshot 2026-11-29 145057" src="https://github.com/user-attachments/assets/bbf1ff7a-c2d2-41ce-8d6b-9d5653b16f94" />
 <img width="932" height="842" alt="Screenshot 2026-11-29 145831" src="https://github.com/user-attachments/assets/c09435c3-d7d0-4152-bca2-5f2989d5b47a" />
+<img width="947" height="836" alt="Screenshot 2026-11-29 145913" src="https://github.com/user-attachments/assets/6a424fa2-fef9-43a2-864d-188919fb654c" />
+
 
 
 
