@@ -1,0 +1,11 @@
+Lead Conversion Rate is the number of leads with status Converted divided by the total number of leads, shown as a percentage.
+Total Revenue is the sum of sale_amount in the fact_sales table.
+Total Sales is the count of sale records in the fact_sales table.
+Sold Properties is the number of properties whose property_status is Sold.
+Available Properties is the number of properties whose property_status is Available.
+Booked Properties is the number of properties whose property_status is Booked.
+Average Property Value is the average list_price of properties, which can be grouped by city.
+Marketing Spend is the amount spent on a campaign, stored in dim_campaign and fact_marketing.
+Lead Status describes the stage of a lead: New, Contacted, Qualified, Site Visit, Negotiation, Booked, Converted or Lost.
+Discount Percentage is the discount given on a sale compared to the list price, stored as discount_pct in fact_sales.
+Residential properties are Apartment, Villa and Row House. Commercial properties are Office, Shop and Commercial Plot.
