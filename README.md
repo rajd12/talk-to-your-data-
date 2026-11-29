@@ -19,7 +19,7 @@ Question → FastAPI (/ask) → Router → LangGraph agent → LLM writes SQL
 Python, FastAPI, LangGraph, Streamlit, SQLite, RAG (KPI definitions), LLM API
 
 ## Setup
-1. git clone https://github.com/rajd12/talk to your data.git
+1. git clone https://github.com/rajd12/talk-to-your-data.git
 2. python -m pip install -r requirements.txt
 3. Copy .env.example to .env and add your API key
 4. Backend: python -m uvicorn main:api --reload
